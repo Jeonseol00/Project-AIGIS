@@ -1,0 +1,13 @@
+# Abaikan folder virtual environment
+venv/
+env/
+
+# Abaikan file cache python
+__pycache__/
+*.pyc
+
+# Abaikan database dan file sensitif (Opsional, tapi disarankan)
+data/
+*.db
+*.log
+.DS_Store
